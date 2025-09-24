@@ -82,7 +82,7 @@ function printReceipt(cart, customerType) {
     let customerDiscount = customerAdjustmentRate(customerType);
     let total = orderTotal(cart, customerType);
     console.log(`Subtotal: ${formatCurrency(subtotal)}`);
-    console.log(`Customer Discount: ${customerDiscount * 100}%`)
+    console.log(`Customer Discount(${customerType}): ${customerDiscount * 100}%`)
     console.log(`Total: ${formatCurrency(total)}`);
 }
 
